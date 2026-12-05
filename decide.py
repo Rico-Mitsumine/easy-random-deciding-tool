@@ -9,7 +9,7 @@ import random
 # 抽選させたい要素をbase_listに追加して使用
 base_list = ["ご飯", "お風呂", "わ・た・し♡"]
 result_list = []
-loop_times = 114154
+loop_times = 114514
 
 for i in range(loop_times):
     result_list.append(random.choice(base_list))
